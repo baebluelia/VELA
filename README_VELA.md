@@ -2,6 +2,8 @@
 
 **Your beauty, in good hands.**
 
+https://vela-beauty-booking.netlify.app/
+
 VELA adalah proyek web yang dirancang untuk membantu pengguna menemukan beauty partner pilihan di Semarang. VELA menghadirkan pengalaman eksplorasi layanan kecantikan, melihat portofolio studio, menemukan informasi layanan dan harga, serta melakukan simulasi alur booking.
 
 VELA juga menyediakan formulir Early Access yang terintegrasi dengan Google Sheets melalui Google Apps Script untuk mengumpulkan calon pengguna yang tertarik dengan layanan VELA.
