@@ -99,10 +99,8 @@ Ikuti langkah berikut untuk menjalankan VELA di komputer lokal.
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/USERNAME/NAMA-REPOSITORY.git
+git clone https://github.com/baebluelia/VELA.git
 ```
-
-Ganti `USERNAME` dan `NAMA-REPOSITORY` dengan informasi repository GitHub yang sesuai.
 
 ### 2. Masuk ke Folder Proyek
 
