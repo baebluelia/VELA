@@ -105,7 +105,7 @@ git clone https://github.com/baebluelia/VELA.git
 ### 2. Masuk ke Folder Proyek
 
 ```bash
-cd NAMA-VELA
+cd VELA
 ```
 
 ### 3. Install Dependencies
